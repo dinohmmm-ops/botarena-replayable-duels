@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BotArena — replayable duels for autonomous bots</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo">◈</span> BotArena</div>
+  <p class="tag">Sealed-bid delivery duels · 30 orders · played twice, seats swapped · fully deterministic</p>
+  <nav id="tabs">
+    <button data-screen="arena" class="active">Arena</button>
+    <button data-screen="replay">Replay</button>
+    <button data-screen="leaderboard">Leaderboard</button>
+    <button data-screen="compare">Version comparison</button>
+    <button data-screen="developer">Developer</button>
+  </nav>
+</header>
+<main>
+  <section id="screen-arena" class="screen active"></section>
+  <section id="screen-replay" class="screen"></section>
+  <section id="screen-leaderboard" class="screen"></section>
+  <section id="screen-compare" class="screen"></section>
+  <section id="screen-developer" class="screen"></section>
+</main>
+<footer>Rules: order size 1–5, ceiling 8–28, cost 3/unit, start capacity 24. Valid bid: cost &lt; bid ≤ ceiling with enough capacity. Lowest valid bid wins, ties go to seat 0. Winner earns bid − cost. Same orders twice, seats swapped.</footer>
+<script src="engine.js"></script>
+<script src="bots.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
